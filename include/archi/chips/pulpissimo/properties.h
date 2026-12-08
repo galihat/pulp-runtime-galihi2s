@@ -102,18 +102,18 @@
 
 #define ARCHI_UDMA_HAS_SPIM   1
 #define ARCHI_UDMA_HAS_UART   1
-#define ARCHI_UDMA_HAS_SDIO      0
+#define ARCHI_UDMA_HAS_SDIO      1 //nambah
 #define ARCHI_UDMA_HAS_I2C    1
-#define ARCHI_UDMA_HAS_I2S    0
+#define ARCHI_UDMA_HAS_I2S    1 //nambah
 #define ARCHI_UDMA_HAS_CAM    0
 #define ARCHI_UDMA_HAS_TRACER 0
 #define ARCHI_UDMA_HAS_FILTER    1
 
 #define ARCHI_UDMA_NB_SPIM   1
 #define ARCHI_UDMA_NB_UART   1
-#define ARCHI_UDMA_NB_SDIO      0
+#define ARCHI_UDMA_NB_SDIO      1 //nmbh
 #define ARCHI_UDMA_NB_I2C    2
-#define ARCHI_UDMA_NB_I2S    0
+#define ARCHI_UDMA_NB_I2S    1 //nambah 
 #define ARCHI_UDMA_NB_CAM    0
 #define ARCHI_UDMA_NB_TRACER 0
 #define ARCHI_UDMA_NB_FILTER    1

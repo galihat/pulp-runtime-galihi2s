@@ -189,6 +189,39 @@ void spim_close(spim_t *spim);
 
 /* end of SPI section */
 
+/* i2s section */
+
+typedef struct {
+  unsigned char periph_id;
+  int i2s_freq;
+  char pdm;
+  short decimation_log2;
+  unsigned char udma_channel;
+  unsigned char i2s_id;
+  char dual;
+  char width;
+  char running;
+  char channels;
+} i2s_t;
+
+typedef struct {
+  uint16_t frequency;         /*!< Sampling frequency in Hz (e.g. 44100). */
+  unsigned short decimation_log2;   /*!< In case PDM is active, give the log2 of the decimation factor. */
+  unsigned char  pdm;               /*!< Activate pulse-density demodulation. */
+  unsigned char  dual;              /*!< Activate dual mode (left and right channels). */
+  unsigned char  width;             /*!< Width of the samples (8 or 16 bits). "32 bits ?" */
+  signed char id;                   /*!< If it is different from -1, this specifies on which I2S interface the device is connected. */
+  unsigned int channels;            /*!< Number of channels for this interface. */
+} i2s_conf_t;
+
+// typedef enum {
+//   i2s_datasize_8 = UDMA_CHANNEL_CFG_SIZE_8,
+//   i2s_datasize_16 = UDMA_CHANNEL_CFG_SIZE_16,
+//   i2s_datasize_32 = UDMA_CHANNEL_CFG_SIZE_32
+// } i2s_datasize_e;
+
+/* end of i2s section */
+
 void synch_barrier();
 
 
